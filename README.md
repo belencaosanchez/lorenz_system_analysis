@@ -120,7 +120,7 @@ ordinarias.
 
 El archivo principal del proyecto es:
 
-- `proyecto_final_edo.mlx`
+- `lorenz_system_analysis.mlx`
 
 ---
 
